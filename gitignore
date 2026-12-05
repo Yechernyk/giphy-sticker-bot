@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary media
+*.gif
+*.webm
+!demo.gif
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
